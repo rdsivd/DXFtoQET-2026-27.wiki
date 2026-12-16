@@ -56,6 +56,9 @@ Tab order may differ between versions.
 4. Enable **Include DXF files in ZIP archives** to process DXFs stored inside ZIP files.
 5. Review the source tree. The folder path appears once, with DXF files underneath.
 
+<img width="1255" height="866" alt="image" src="https://github.com/user-attachments/assets/fafd4c05-0f11-47a5-a0d7-82c9a8fb8788" />
+
+
 ### Selecting files
 
 - **DXF checkbox:** include or exclude one file.
@@ -71,6 +74,9 @@ Tab order may differ between versions.
 - Under **Conversion settings → DXF application**, browse for an executable such as `acad.exe`. Leaving the field empty uses the operating system's default DXF file association.
 
 ## 5. Conversion settings
+
+<img width="1262" height="871" alt="image" src="https://github.com/user-attachments/assets/c18e91bf-4330-466c-a8e9-3ad6b08f0b63" />
+
 
 ### Output directory
 
@@ -95,11 +101,18 @@ Use **Save settings** to retain your configuration and **Cancel changes** to res
 
 1. Add DXF sources under **Source files**.
 2. Check the required files or folders.
-3. Verify the output directory and **Scale = 2.0000**.
+3. Verify the output directory and **acad 1 mm = qet 2px **.
 4. Enable **Overwrite existing** if appropriate.
 5. Start batch conversion.
 6. Review **Process log** and **Results**.
 7. Open the generated element in the **QET Element Editor** to verify its appearance.
+
+<img width="1257" height="866" alt="image" src="https://github.com/user-attachments/assets/8c548f4a-144c-4ba1-8aa4-eee2753da88d" />
+
+### View QET collection
+
+<img width="1271" height="872" alt="image" src="https://github.com/user-attachments/assets/9b3db4cd-30f8-460f-8c93-932e18253f0c" />
+
 
 ### Geometry and text
 
@@ -112,7 +125,15 @@ Use **Save settings** to retain your configuration and **Cancel changes** to res
 
 `ATTRIB` values are mapped to QET information fields. Unsupported characters in attribute names are normalized when needed, for example `PHYSICAL_ADD.` becomes `physical_add`. Custom fields are registered in native QET `elementInformations` and `customInformations` XML sections.
 
+<img width="1266" height="872" alt="image" src="https://github.com/user-attachments/assets/7fa0e30a-ad41-4c39-bdfd-91cbcb4160b9" />
+
+<img width="728" height="660" alt="image" src="https://github.com/user-attachments/assets/3fd19d20-0173-4f1a-9d1a-307431e67ca9" />
+
+
 ## 7. Source DXF projectfiles: converting DXF to `.qet`
+
+<img width="1260" height="868" alt="image" src="https://github.com/user-attachments/assets/f8417e2d-4bc0-4fac-84c1-c90cb10e1a24" />
+
 
 > **Experimental:** Project conversion does not yet reproduce every original AutoCAD/EPLAN drawing perfectly. Verify folio layout, symbol positions and missing geometry.
 
