@@ -109,9 +109,6 @@ Use **Save settings** to retain your configuration and **Cancel changes** to res
 
 <img width="1257" height="866" alt="image" src="https://github.com/user-attachments/assets/8c548f4a-144c-4ba1-8aa4-eee2753da88d" />
 
-### View QET collection
-
-<img width="1271" height="872" alt="image" src="https://github.com/user-attachments/assets/9b3db4cd-30f8-460f-8c93-932e18253f0c" />
 
 
 ### Geometry and text
@@ -166,6 +163,9 @@ Use **Save settings** to retain your configuration and **Cancel changes** to res
 - **Generated QET element:** inspect the output before opening it in QET.
 - **Collection element:** browse elements in User and Company collections.
 - **QET project viewer:** open a `.qet` project, select folios and use zoom/pan controls.
+
+<img width="1271" height="872" alt="image" src="https://github.com/user-attachments/assets/9b3db4cd-30f8-460f-8c93-932e18253f0c" />
+
 - **Element properties:** inspect and edit supported type and information fields of selected `.elmt` files. Saving modifies the file; keep a backup when necessary.
 
 ## 9. Process log
