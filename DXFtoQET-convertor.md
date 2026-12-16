@@ -45,6 +45,9 @@ Launch `DXF_QET_Converter.exe` from the distribution folder. For a **OneDir** bu
 
 Tab order may differ between versions.
 
+<img width="1257" height="868" alt="image" src="https://github.com/user-attachments/assets/83faad11-ed02-46ff-b8c5-0e261a7503b9" />
+
+
 ## 4. Adding DXF sources
 
 1. Open **Source files**.
